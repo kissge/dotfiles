@@ -10,6 +10,8 @@
         find . -maxdepth 1 -type d -exec \
             zsh -c '[[ -n $(find "$1" -type f -atime -3 -print -quit) ]] || printf %s\\0 "$1"' zsh {} \;
     )"})
+    old_files=(${arr:#.})
+    old_files=(${arr:#..})
 
     if [ -n "$old_files" ]; then
         echo 'These file(s) have not been accessed for more than three days:'

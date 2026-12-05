@@ -30,4 +30,6 @@ fi
 
 add_source /opt/google-cloud-cli/path.zsh.inc
 
-eval "$(mise activate zsh)"
+if (( ${+commands[mise]} )); then
+    eval "$(mise activate zsh)"
+fi

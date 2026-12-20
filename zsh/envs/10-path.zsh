@@ -21,6 +21,7 @@ add_path "$HOME"/.config/bin/vendor
 add_path "$HOME"/.local/bin
 add_path /opt/homebrew/bin
 add_path "$ZIM_HOME/modules/iTerm2-shell-integration/utilities"
+add_path "$HOME"/Library/Android/sdk/platform-tools
 
 add_path /usr/local/bin
 
